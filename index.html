@@ -309,6 +309,24 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
 <link rel="alternate" hreflang="fr" href="https://icongrp.co.uk/fr/">
 <style>.nav-links li.lang-switch{display:flex;align-items:center;gap:0;}.nav-links li.lang-switch a{display:inline-flex;align-items:center;gap:5px;color:var(--muted)!important;font-size:12.5px;font-weight:700;letter-spacing:.04em;padding:4px 6px!important;border:1px solid var(--border);border-radius:6px;}
 .nav-links li.lang-switch a:hover{color:var(--navy)!important;border-color:var(--navy);}</style>
+<style>
+/* ===== HOME HERO (consultancy) ===== */
+.hero{position:relative;width:100%;max-width:100%;aspect-ratio:auto;min-height:0;display:block;padding:0;background:linear-gradient(45deg,#123e51 0%,#185268 55%,#092d40 100%);overflow:hidden;}
+.hero-arch{position:absolute;top:0;right:0;width:59%;height:100%;background:url('images/hero-architecture.jpg') center/cover no-repeat;clip-path:polygon(44% 0,100% 0,100% 100%,0 100%);}
+.hero-arch::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,82,104,.35) 0%,rgba(24,82,104,0) 45%);}
+.hero-corner{position:absolute;left:0;bottom:0;width:325px;height:140px;background:#082e41;opacity:.8;clip-path:polygon(0 0,100% 100%,0 100%);}
+.hero-content{position:relative;z-index:3;width:100%;max-width:none;margin:0;box-sizing:border-box;padding:clamp(100px,5.5vw,105px) 6.6% clamp(70px,6.2vw,120px);}
+.hero-rule{display:block;width:48px;height:1px;background:rgba(255,255,255,.7);margin-bottom:18px;}
+.hero-eyebrow{display:block;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-bottom:34px;}
+.hero h1{font-weight:700;font-size:clamp(40px,4.1vw,80px);line-height:1.08;letter-spacing:-.02em;color:#fff;max-width:58%;margin:0;position:relative;}
+.hero h1 .accent{color:#79C9EE;}
+.hero-sub{font-size:clamp(16px,1.3vw,24px);color:#fff;max-width:min(620px,42%);line-height:1.45;margin:30px 0 0;font-weight:400;}
+.hero-link{display:inline-flex;align-items:center;gap:12px;margin-top:clamp(56px,5.8vw,110px);color:#fff;font-size:clamp(15px,1.2vw,23px);font-weight:600;text-decoration:none;padding-bottom:12px;border-bottom:1.5px solid rgba(255,255,255,.9);}
+.hero-link svg{width:1.1em;height:1.1em;stroke:currentColor;fill:none;stroke-width:2;}
+.hero-link:hover{color:#79C9EE;border-bottom-color:#79C9EE;}
+@media(max-width:1100px){.hero h1{max-width:60%;}.hero-sub{max-width:52%;}}
+@media(max-width:800px){.hero-arch{width:100%;clip-path:none;opacity:.28;}.hero-arch::before{background:linear-gradient(90deg,rgba(18,62,81,.6),rgba(18,62,81,.2));}.hero-corner{display:none;}.hero-content{padding:96px 24px 80px;}.hero h1{font-size:clamp(34px,8.5vw,48px);max-width:100%;}.hero-sub{max-width:100%;}.hero-sub{font-size:16px;max-width:100%;}.hero-link{margin-top:44px;}}
+</style>
 </head>
 <body>
 
@@ -341,14 +359,14 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
 </nav>
 
 <section class="hero">
-  <div class="hero-scrim"></div>
+  <div class="hero-arch" role="img" aria-label=""></div>
+  <div class="hero-corner"></div>
   <div class="hero-content">
-    <h1 class="hero-h1">One Group.<br><span class="accent">Every Solution.</span></h1>
-    <p class="hero-sub">Integrated services, operational delivery and professional expertise across the United Kingdom, Africa and the Middle East.</p>
-    <div class="hero-cta">
-      <a href="about.html" class="hbtn hbtn-primary">Explore Our Group <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a href="contact.html" class="hbtn hbtn-outline">Work With Us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
+    <span class="hero-rule"></span>
+    <span class="hero-eyebrow">International Consulting &amp; Professional Services</span>
+    <h1 class="hero-h1">Specialist consultancy<br>for <span class="accent">complex markets.</span></h1>
+    <p class="hero-sub">Strategic advice, compliance support and delivery expertise across the United Kingdom, DR Congo and the UAE.</p>
+    <a href="#divisions" class="hero-link">Explore Our Expertise <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 
