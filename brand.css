@@ -1,0 +1,69 @@
+/* ===== ICONGRP visual identity (Dec 2026) =====
+   Loaded after shared.css and page styles. Palette, buttons, forms, cards, footer. */
+:root{
+  --navy:#15485C;--navy-mid:#1C5A72;--blue:#15485C;--blue-light:#1C5A72;
+  --accent:#79C9EE;--accent-dim:rgba(121,201,238,.18);
+  --text:#536671;--muted:#536671;--heading:#102F40;
+  --bg:#F3F6F7;--bg-mid:#E9EEF0;--border:#D7E0E4;--white:#FFFFFF;
+  --dark:#092F40;--gold:#15485C;--gold-dim:rgba(21,72,92,.08);
+  --dr-navy:#15485C;--dr-blue:#15485C;--dr-blue-light:#1C5A72;--dr-accent:#79C9EE;--dr-muted:#536671;--dr-grey:#F3F6F7;--dr-border:#D7E0E4;
+  --cs-navy:#15485C;--cs-blue:#15485C;--cs-blue-light:#1C5A72;--cs-accent:#79C9EE;--cs-muted:#536671;--cs-grey:#F3F6F7;--cs-border:#D7E0E4;
+  --cp-navy:#15485C;--cp-blue:#15485C;--cp-blue-light:#1C5A72;--cp-accent:#79C9EE;--cp-muted:#536671;--cp-grey:#F3F6F7;--cp-border:#D7E0E4;
+  --co-navy:#15485C;--co-blue:#15485C;--co-blue-light:#1C5A72;--co-accent:#79C9EE;--co-muted:#536671;--co-grey:#F3F6F7;--co-border:#D7E0E4;
+  --cc-navy:#15485C;--cc-blue:#15485C;--cc-blue-light:#1C5A72;--cc-accent:#79C9EE;--cc-muted:#536671;--cc-grey:#F3F6F7;--cc-border:#D7E0E4;
+  --ab-navy:#15485C;--ab-blue:#15485C;--ab-blue-light:#1C5A72;--ab-accent:#79C9EE;--ab-muted:#536671;--ab-grey:#F3F6F7;--ab-border:#D7E0E4;
+  --ink:#102F40;--line:#D7E0E4;
+}
+body{background:#FFFFFF;color:#536671;}
+.section-title,.dr-title,.co-title,.cp-title,.cs-title,.ab-title{color:#102F40;}
+.section-eyebrow,.eyebrow,.dr-eyebrow,.co-eyebrow,.cp-eyebrow,.cs-eyebrow,.ab-eyebrow{color:#15485C;}
+/* Links */
+a{color:#15485C;}
+/* Nav */
+nav{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #D7E0E4!important;box-shadow:none!important;backdrop-filter:none!important;}
+.nav-logo{color:#102F40!important;}
+.nav-logo span{color:#15485C!important;}
+.nav-links > li > a:not(.nav-cta):not(.nav-portal),.nav-drop-toggle,.dropdown a{color:#102F40!important;}
+.nav-links a:hover,.nav-drop-toggle:hover{color:#15485C!important;}
+.dropdown{border-radius:0!important;border:1px solid #D7E0E4!important;box-shadow:0 8px 24px rgba(16,47,64,.08)!important;}
+.dropdown a{border-radius:0!important;}
+.nav-cta{background:#15485C!important;color:#fff!important;border-radius:0!important;border:1px solid #15485C!important;}
+.nav-portal,.nav-login{background:transparent!important;color:#15485C!important;border-radius:0!important;border:1px solid #15485C!important;}
+.nav-portal:hover,.nav-login:hover{background:#15485C!important;color:#fff!important;}
+.nav-links li.lang-switch a{border-radius:0!important;border-color:#D7E0E4!important;color:#536671!important;}
+.nav-links li.lang-switch a:hover{color:#102F40!important;border-color:#102F40!important;}
+/* Buttons: square-edged */
+.btn,.btn-primary,.btn-white,.btn-outline,.btn-outline-white,.btn-dark,.btn-navy,.btn-blue,.cta-btn,.cta-btn-white,.cta-btn-outline,.form-btn,.hero-btn,.card-btn,.dr-btn,.dr-btn-light,.dr-btn-outline,.co-btn,.cp-btn,.cs-btn,.ab-btn,.dv-btn,.hb-btn,.uae-btn,.btn-wa,.nf-cta-btn,.explore-btn,.proj-btn,button[type="submit"]{
+  border-radius:0!important;box-shadow:none!important;transform:none!important;letter-spacing:.01em;}
+.btn-primary,.btn-dark,.btn-navy,.btn-blue,.cta-btn,.form-btn,.dr-btn,.co-btn,.cp-btn,.cs-btn,.ab-btn,.dv-btn,.hb-btn,.uae-btn,.nf-cta-btn,button[type="submit"]{background:#15485C!important;color:#fff!important;border:1px solid #15485C!important;}
+.btn-primary:hover,.btn-dark:hover,.btn-navy:hover,.btn-blue:hover,.cta-btn:hover,.form-btn:hover,.dr-btn:hover,.co-btn:hover,.cp-btn:hover,.cs-btn:hover,.ab-btn:hover,.dv-btn:hover,.hb-btn:hover,.uae-btn:hover,.nf-cta-btn:hover,button[type="submit"]:hover{background:#102F40!important;border-color:#102F40!important;}
+.btn-white,.cta-btn-white,.dr-btn-light{background:#fff!important;color:#102F40!important;border:1px solid #fff!important;}
+.btn-outline,.cta-btn-outline,.dr-btn-outline{background:transparent!important;color:#15485C!important;border:1px solid #15485C!important;}
+.btn-outline-white{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.7)!important;}
+/* Cards and panels: calmer */
+.card,.svc-card,.service-card,.dr-card,.co-card,.cp-card,.cs-card,.ab-card,.region-card,.division-card,.appr-card,.impact-card,.feature-card,.info-card,.form-wrap,.lr-contact,.stat-item,.ua-svc,.co-proj,.job-card,.faq-item,.timeline-item,.value-card,.step-card,.sector-card,.practice-card{
+  border-radius:2px!important;box-shadow:none!important;}
+.card:hover,.svc-card:hover,.service-card:hover,.dr-card:hover,.co-card:hover,.cp-card:hover,.ab-card:hover,.region-card:hover,.division-card:hover,.appr-card:hover,.ua-svc:hover,.job-card:hover,.sector-card:hover,.practice-card:hover{box-shadow:none!important;transform:none!important;border-color:#15485C!important;}
+/* Forms */
+.form-input,.form-select,.form-textarea,input[type="text"],input[type="email"],input[type="tel"],input[type="date"],input[type="time"],select,textarea{border-radius:0!important;border:1px solid #D7E0E4!important;background:#fff!important;color:#102F40!important;box-shadow:none!important;}
+.form-input:focus,.form-select:focus,.form-textarea:focus,input:focus,select:focus,textarea:focus{border-color:#15485C!important;outline:none!important;box-shadow:0 0 0 2px rgba(121,201,238,.35)!important;}
+.form-label{color:#102F40!important;}
+.form-success{border-radius:0!important;background:#F3F6F7!important;border:1px solid #15485C!important;color:#102F40!important;}
+/* Dark sections */
+.page-hero-glow,.page-hero-dots,.hero-glow,.dr-glow,.co-glow,.cp-glow,.cs-glow,.ab-glow,.dv-glow,.hb-glow,.hero-card-glow,.sp-glow,.wp-glow,.cd-glow,.wd-glow,.tb-glow,.cta-glow,.nf-glow,.nf-cta::before,.nf-cta::after{display:none!important;}
+/* Footer */
+.nf{background:#092F40!important;border-top:1px solid rgba(255,255,255,.08)!important;}
+.nf-cta{background:#F3F6F7!important;border-top:1px solid #D7E0E4;}
+.nf-cta h3,.nf-cta strong{color:#102F40!important;}
+.nf a{color:rgba(255,255,255,.78);}
+.nf a:hover{color:#79C9EE;}
+.nf-col h4{color:#fff;}
+.nf-social a{border-radius:0!important;}
+/* Decorative gradients off */
+.hero-shimmer,.card-shimmer,.shimmer{display:none!important;}
+/* Section backgrounds */
+.section-alt,.bg-light,.alt-section{background:#F3F6F7!important;}
+/* Accessibility: keep accent text off white */
+.accent-text{color:#15485C;}
+/* Breadcrumb */
+.breadcrumb a{color:rgba(255,255,255,.7);}
