@@ -293,6 +293,9 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
 .cb-sub{font-size:16px!important;color:var(--muted)!important;margin-bottom:36px!important;}
 .cb-btn{display:inline-flex;align-items:center;gap:11px;background:var(--navy);color:#fff;padding:17px 38px;border-radius:2px;font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s,box-shadow .15s;}
 .cb-btn:hover{transform:translateY(-2px);box-shadow:none;}
+.cb-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.cb-btn-outline{background:transparent;color:var(--navy);border:1px solid var(--navy);}
+.cb-btn-outline:hover{background:var(--navy);color:#fff;}
 .cb-btn svg{width:17px;height:17px;}
 .cb-photo{position:absolute;top:0;right:0;bottom:0;width:47%;background:#15485C url('images/compliance-photo.jpg') center top/cover no-repeat;z-index:1;}
 .cb-ph-label{position:absolute;top:50%;left:58%;transform:translate(-50%,-50%);font-size:11px;font-weight:600;color:rgba(255,255,255,.4);letter-spacing:.05em;text-transform:uppercase;}
@@ -328,6 +331,11 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
 @media(max-width:800px){.hero-arch{width:100%;clip-path:none;opacity:.28;}.hero-arch::before{background:linear-gradient(90deg,rgba(18,62,81,.6),rgba(18,62,81,.2));}.hero-corner{display:none;}.hero-content{padding:96px 24px 80px;}.hero h1{font-size:clamp(34px,8.5vw,48px);max-width:100%;}.hero-sub{max-width:100%;}.hero-sub{font-size:16px;max-width:100%;}.hero-link{margin-top:44px;}}
 </style>
 <link rel="stylesheet" href="brand.css">
+<style>.nav-portals .nav-portal{cursor:pointer;background:transparent;font:inherit;}
+.nav-portals .dropdown{left:auto;right:0;}
+.dd-soon{display:block;padding:10px 20px;color:#536671;font-size:14px;cursor:default;white-space:nowrap;}
+.dd-soon em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7A8A94;margin-left:8px;}
+</style>
 </head>
 <body>
 
@@ -354,7 +362,7 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
     </li>
     <li><a href="careers.html">Careers</a></li>
     <li><a href="contact.html">Contact</a></li>
-    <li class="lang-switch"><a href="fr/index.html" hreflang="fr" title="Version française"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg>FR</a></li><li><a href="portal.html" class="nav-portal">Lingua Login</a></li>
+    <li class="lang-switch"><a href="fr/index.html" hreflang="fr" title="Version française"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg>FR</a></li><li class="has-dropdown nav-portals"><button class="nav-drop-toggle nav-portal">Client Portals &#9660;</button><ul class="dropdown"><li><a href="portal.html">ICON Lingua</a></li><li><span class="dd-soon" title="Coming soon">ICON Compliance <em>Coming soon</em></span></li></ul></li>
   </ul>
   <button class="nav-burger" id="navburger">&#9776;</button>
 </nav>
@@ -502,8 +510,8 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
   <div class="cb-inner">
     <div class="cb-text reveal">
       <span class="cb-eyebrow">Compliance &amp; Responsible Sourcing</span>
-      <h2>Prove your<br><span class="accent">supply chain is clean.</span></h2>
-      <p>We collect evidence at source, verify it and turn it into audit-ready proof for buyers, regulators and supply-chain partners.</p>
+      <h2>Responsible sourcing.<br><span class="accent">Compliance simplified.</span></h2>
+      <p>ICON Compliance is our dedicated digital platform for managing documents, inspections, traceability and due diligence in one place, supported by our on-the-ground compliance team in the Democratic Republic of Congo.</p>
       <div class="cb-tags">
         <span>Site Monitoring</span><span class="cb-div">|</span>
         <span>Traceability</span><span class="cb-div">|</span>
@@ -511,7 +519,7 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
         <span>Due-Diligence Dossiers</span>
       </div>
       <p class="cb-sub">Independent &#183; OECD-aligned &#183; English &amp; French</p>
-      <a href="compliance.html" class="cb-btn">Explore Compliance <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="cb-btns"><a href="compliance.html" class="cb-btn">Explore Compliance <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="compliance.html#platform" class="cb-btn cb-btn-outline">Discover Our Platform <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
   <div class="cb-photo" style="background:url('images/compliance-photo.jpg') center/cover no-repeat;"></div>

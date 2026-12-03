@@ -293,6 +293,9 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
 .cb-sub{font-size:16px!important;color:var(--muted)!important;margin-bottom:36px!important;}
 .cb-btn{display:inline-flex;align-items:center;gap:11px;background:var(--navy);color:#fff;padding:17px 38px;border-radius:2px;font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s,box-shadow .15s;}
 .cb-btn:hover{transform:translateY(-2px);box-shadow:none;}
+.cb-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.cb-btn-outline{background:transparent;color:var(--navy);border:1px solid var(--navy);}
+.cb-btn-outline:hover{background:var(--navy);color:#fff;}
 .cb-btn svg{width:17px;height:17px;}
 .cb-photo{position:absolute;top:0;right:0;bottom:0;width:47%;background:#15485C url('../images/compliance-photo.jpg') center top/cover no-repeat;z-index:1;}
 .cb-ph-label{position:absolute;top:50%;left:58%;transform:translate(-50%,-50%);font-size:11px;font-weight:600;color:rgba(255,255,255,.4);letter-spacing:.05em;text-transform:uppercase;}
@@ -503,8 +506,8 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
   <div class="cb-inner">
     <div class="cb-text reveal">
       <span class="cb-eyebrow">Conformité et approvisionnement responsable</span>
-      <h2>Prouvez la fiabilité<br><span class="accent">de votre filière.</span></h2>
-      <p>Nous collectons les preuves à la source, les vérifions et les transformons en éléments prêts pour l'audit, à destination des acheteurs, des régulateurs et des partenaires de la chaîne d'approvisionnement.</p>
+      <h2>Approvisionnement responsable.<br><span class="accent">Conformité simplifiée.</span></h2>
+      <p>ICON Compliance est notre plateforme numérique dédiée à la gestion des documents, des inspections, de la traçabilité et de la diligence raisonnable en un seul endroit, avec l'appui de notre équipe conformité présente sur le terrain en République démocratique du Congo.</p>
       <div class="cb-tags">
         <span>Suivi des sites</span><span class="cb-div">|</span>
         <span>Traçabilité</span><span class="cb-div">|</span>
@@ -512,7 +515,7 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding
         <span>Diligence raisonnable</span>
       </div>
       <p class="cb-sub">Indépendant &#183; Conforme à l'OCDE &#183; Anglais et français</p>
-      <a href="../compliance.html" class="cb-btn">Découvrir la conformité <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="cb-btns"><a href="../compliance.html" class="cb-btn">Découvrir la conformité <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="../compliance.html#platform" class="cb-btn cb-btn-outline">Découvrir notre plateforme <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
   <div class="cb-photo" style="background:url('../images/compliance-photo.jpg') center/cover no-repeat;"></div>

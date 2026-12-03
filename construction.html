@@ -114,6 +114,11 @@
 }
 </style>
 <link rel="stylesheet" href="brand.css">
+<style>.nav-portals .nav-portal{cursor:pointer;background:transparent;font:inherit;}
+.nav-portals .dropdown{left:auto;right:0;}
+.dd-soon{display:block;padding:10px 20px;color:#536671;font-size:14px;cursor:default;white-space:nowrap;}
+.dd-soon em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7A8A94;margin-left:8px;}
+</style>
 </head>
 <body>
 <nav><a href="index.html" class="nav-logo">ICON<span>GRP</span></a><ul class="nav-links" id="navlinks">
@@ -130,7 +135,7 @@
     </li>
     <li><a href="careers.html">Careers</a></li>
     <li><a href="contact.html">Contact</a></li>
-    <li><a href="portal.html" class="nav-portal">Lingua Login</a></li>
+    <li class="has-dropdown nav-portals"><button class="nav-drop-toggle nav-portal">Client Portals &#9660;</button><ul class="dropdown"><li><a href="portal.html">ICON Lingua</a></li><li><span class="dd-soon" title="Coming soon">ICON Compliance <em>Coming soon</em></span></li></ul></li>
   </ul><button class="nav-burger" id="navburger">&#9776;</button></nav>
 <div class="co-page">
 

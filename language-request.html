@@ -29,6 +29,11 @@
 .form-hint{font-size:12.5px;color:var(--muted);margin-top:6px;}
 @media(max-width:900px){.lr-wrap{grid-template-columns:1fr;gap:32px;padding:48px 20px;}.form-wrap{padding:26px 20px;}}
 </style><link rel="stylesheet" href="brand.css">
+<style>.nav-portals .nav-portal{cursor:pointer;background:transparent;font:inherit;}
+.nav-portals .dropdown{left:auto;right:0;}
+.dd-soon{display:block;padding:10px 20px;color:#536671;font-size:14px;cursor:default;white-space:nowrap;}
+.dd-soon em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7A8A94;margin-left:8px;}
+</style>
 </head><body><nav><a href="index.html" class="nav-logo">ICON<span>GRP</span></a><ul class="nav-links" id="navlinks">
     <li><a href="about.html">About</a></li>
     <li class="has-dropdown"><button class="nav-drop-toggle">UK &#9660;</button><ul class="dropdown"><li><a href="care.html">Care &amp; Community</a></li><!-- Facilities hidden: <li><a href="facilities.html">Facilities &amp; Cleaning</a></li> --><li><a href="consultancy.html">Consultancy</a></li></ul></li>
@@ -43,7 +48,7 @@
     </li>
     <li><a href="careers.html">Careers</a></li>
     <li><a href="contact.html">Contact</a></li>
-    <li><a href="portal.html" class="nav-portal">Lingua Login</a></li>
+    <li class="has-dropdown nav-portals"><button class="nav-drop-toggle nav-portal">Client Portals &#9660;</button><ul class="dropdown"><li><a href="portal.html">ICON Lingua</a></li><li><span class="dd-soon" title="Coming soon">ICON Compliance <em>Coming soon</em></span></li></ul></li>
   </ul><button class="nav-burger" id="navburger">&#9776;</button></nav>
 <div class="breadcrumb"><div class="breadcrumb-inner max-w"><a href="index.html">Home</a> <span class="breadcrumb-sep">&#8250;</span> <a href="translation.html">Language &amp; Translation</a> <span class="breadcrumb-sep">&#8250;</span> <span class="breadcrumb-current">Request Language Services</span></div></div>
 <section class="page-hero"><div class="page-hero-dots"></div><div class="page-hero-glow"></div><div class="page-hero-inner"><span class="eyebrow">Language &amp; Translation</span><h1>Request Translation or<br>Interpreting Services</h1><p class="hero-desc">Need a document translated or an interpreter for a meeting, appointment or hearing? Tell us what you need and we will come back with a quote and availability, usually within one working day.</p></div></section>
