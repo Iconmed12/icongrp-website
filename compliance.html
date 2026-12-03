@@ -188,6 +188,19 @@
 @media(max-width:900px){.cp-page section.cp-platform{padding:64px 24px;}.cp-platform-head{grid-template-columns:1fr;gap:20px;}.cp-caps{grid-template-columns:1fr 1fr;}}
 @media(max-width:560px){.cp-caps{grid-template-columns:1fr;}}
 </style>
+<style>
+.cp-aud{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.cp-aud-card{background:#fff;border:1px solid #D7E0E4;padding:40px 36px;display:flex;flex-direction:column;}
+.cp-aud-kicker{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#15485C;margin-bottom:14px;}
+.cp-aud-card h3{font-size:26px;font-weight:800;color:#102F40;letter-spacing:-.01em;margin-bottom:14px;}
+.cp-aud-card p{font-size:15px;line-height:1.65;color:#536671;margin-bottom:18px;}
+.cp-aud-card ul{list-style:none;margin:0 0 26px;padding:0;}
+.cp-aud-card li{position:relative;padding-left:18px;font-size:14px;color:#102F40;line-height:1.55;margin-bottom:9px;}
+.cp-aud-card li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;background:#79C9EE;}
+.cp-aud-card .cp-btn{margin-top:auto;align-self:flex-start;}
+.cp-aud-note{margin-top:22px;font-size:13.5px;color:#536671;}
+@media(max-width:900px){.cp-aud{grid-template-columns:1fr;}.cp-aud-card{padding:28px 22px;}}
+</style>
 </head>
 <body>
 <nav><a href="index.html" class="nav-logo">ICON<span>GRP</span></a><ul class="nav-links" id="navlinks">
@@ -212,13 +225,13 @@
 <section class="cp-hero cp-banner" style="background-image:url('images/comp-hero.jpg');">
   <div class="cp-split-content">
     <span class="cp-eyebrow">Compliance &amp; Responsible Sourcing</span>
-    <h1>Prove your supply<br>chain <span class="a">is clean.</span></h1>
-    <p>European regulation now requires companies to prove where their materials come from and how they were produced. We collect the evidence, verify it, and package the proof your buyers and auditors require. We do not trade the goods we verify. We gather and check the evidence your notified body, auditors and buyers will test.</p>
+    <h1>Compliance for the cobalt supply chain.<br><span class="a">Managed on the ground. Verified in the UK.</span></h1>
+    <p>ICON Compliance combines a dedicated digital platform, Congolese field personnel and UK compliance oversight. Mining companies use it to manage their obligations every day. International buyers use it to hold verified, field-level evidence their regulators and auditors will test.</p>
     <div class="cp-hero-btns">
-      <a href="#contact" class="cp-btn">Request a Compliance Review <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a href="#founding" class="cp-btn cp-btn-outline">See How It Works</a>
+      <a href="#contact" class="cp-btn">Request a Demonstration <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#audiences" class="cp-btn cp-btn-outline">Who We Work With</a>
     </div>
-    <div class="cp-hero-tags"><span>Independent</span><span>Aligned to OECD guidance</span><span>English &amp; French</span><span>Fixed fees</span></div>
+    <div class="cp-hero-tags"><span>Independent</span><span>Aligned to OECD guidance</span><span>English &amp; French</span><span>Kinshasa &#183; Kolwezi &#183; Milton Keynes</span></div>
   </div>
 </section>
 <section class="cp-platform" id="platform">
@@ -242,11 +255,46 @@
     </div>
   </div>
 </section>
+<section class="cp-sec grey" id="audiences">
+  <div class="cp-wrap">
+    <div class="cp-head">
+      <div><span class="cp-eyebrow">Who We Support</span><h2 class="cp-h2">Two clients. <span class="a">One platform.</span></h2></div>
+      <p class="cp-lead">Mining companies and their international buyers need different things from compliance. ICON Compliance serves both, on the same evidence base.</p>
+    </div>
+    <div class="cp-aud">
+      <div class="cp-aud-card">
+        <span class="cp-aud-kicker">For mining companies</span>
+        <h3>Managed Compliance Services</h3>
+        <p>Manage your regulatory obligations, policies, inspections and corrective actions with dedicated local support. Our Kolwezi team works inside your ICON Compliance workspace, so licences, policies, site records and actions stay current and audit-ready.</p>
+        <ul>
+          <li>Licence, permit and policy management with electronic signatures</li>
+          <li>Scheduled site inspections and corrective action tracking</li>
+          <li>Ongoing readiness against OECD, Batteries Regulation and scheme requirements</li>
+          <li>Support in French, Swahili and local languages</li>
+        </ul>
+        <a href="#contact" class="cp-btn">Talk to Us About Managed Compliance</a>
+      </div>
+      <div class="cp-aud-card">
+        <span class="cp-aud-kicker">For international buyers</span>
+        <h3>Supply Chain Due Diligence</h3>
+        <p>Gain visibility into your suppliers through field-level assessments, traceability records and documented evidence. Everything is collected at source, reviewed by our UK team and delivered in the format your notified body, auditors and regulators expect.</p>
+        <ul>
+          <li>Independent site verification with photographs, GPS and dated evidence</li>
+          <li>Traceability records from origin through the chain of custody</li>
+          <li>Due diligence dossiers mapped to the OECD five-step framework</li>
+          <li>Continuous monitoring as rules and suppliers change</li>
+        </ul>
+        <a href="#contact" class="cp-btn">Talk to Us About Due Diligence</a>
+      </div>
+    </div>
+    <p class="cp-aud-note">We also work with cooperatives formalising their operations, and with assurance and traceability firms that need a trusted field partner in the DRC.</p>
+  </div>
+</section>
 <section class="cp-sec white" id="regulation">
   <div class="cp-wrap">
     <div class="cp-head">
-      <div><span class="cp-eyebrow">Preparing for 2027</span><h2 class="cp-h2">Regulation has moved the burden <span class="a">of proof onto the buyer.</span></h2></div>
-      <p class="cp-lead">Under the EU Batteries Regulation, due diligence obligations apply from 18 August 2027. Together with the EU Deforestation Regulation and, from 2029, the CSDDD, the company placing goods on the European market must prove they are traceable, legally produced and free of human rights abuse. That proof has to be gathered at source. Around 70% of the world's cobalt originates in the Democratic Republic of Congo, which is where we work.</p>
+      <div><span class="cp-eyebrow">Preparing for 2027</span><h2 class="cp-h2">Preparing the cobalt supply chain <span class="a">for 2027.</span></h2></div>
+      <p class="cp-lead">Under the EU Batteries Regulation, due diligence obligations apply from 18 August 2027. Together with the EU Deforestation Regulation and, from 2029, the CSDDD, the company placing goods on the European market must prove they are traceable, legally produced and free of human rights abuse. Around 70% of the world's cobalt originates in the Democratic Republic of Congo, and since October 2025 it leaves the country under an export quota system run by ARECOMS, with artisanal cobalt sold only through the state company EGC. Compliance now has to be managed on the ground, continuously, by people who know that system. That is what ICON Compliance is built for.</p>
     </div>
   </div>
 </section>
@@ -254,7 +302,7 @@
   <div class="cp-wrap">
     <div class="cp-grid5">
       <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="4" width="12" height="18" rx="2"/><path d="M10 2h4M9 10h6M9 14h6"/></svg><strong>EU Batteries Regulation</strong><span>Due diligence from 18 Aug 2027</span></div>
-      <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22V12M12 12c-5 0-8-3-8-8 5 0 8 3 8 8zM12 14c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg><strong>EU Deforestation Regulation</strong><span>Applies from Dec 2026</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22V12M12 12c-5 0-8-3-8-8 5 0 8 3 8 8zM12 14c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg><strong>EU Deforestation Regulation</strong><span>Application date set by the EU</span></div>
       <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3.5 3 16.5 0 20M12 2c-3 3.5-3 16.5 0 20"/></svg><strong>OECD Due Diligence Guidance</strong><span>In force</span></div>
       <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg><strong>Conflict Minerals (3TG)</strong><span>In force</span></div>
       <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg><strong>CSDDD</strong><span>July 2029, over 5,000 staff and &euro;1.5bn turnover</span></div>
@@ -265,7 +313,7 @@
 <section class="cp-sec white" id="services">
   <div class="cp-wrap">
     <div class="cp-head">
-      <div><span class="cp-eyebrow">Our Compliance Services</span><h2 class="cp-h2">Assurance, <span class="a">not extraction.</span></h2></div>
+      <div><span class="cp-eyebrow">Our Compliance Services</span><h2 class="cp-h2">Responsible sourcing. <span class="a">Verified at source.</span></h2></div>
       <p class="cp-lead">Six services that turn an undocumented supply chain into a defensible compliance position, delivered through the ICON Compliance platform and our field team. Every engagement ends with a written report: summary and rating, regulatory position, findings with evidence, and the gaps and actions that stand between the site and audit readiness.</p>
     </div>
     <div class="cp-grid3">
@@ -278,17 +326,7 @@
     </div>
   </div>
 </section>
-<section class="cp-sec white">
-  <div class="cp-wrap">
-    <div class="cp-head"><div><span class="cp-eyebrow">Who We Support</span><h2 class="cp-h2">Four kinds <span class="a">of client.</span></h2></div></div>
-    <div class="cp-grid4">
-      <div class="cp-card"><h3>Importers &amp; Brands</h3><p>Battery makers, EV manufacturers and electronics brands placing goods on the EU market, who carry the legal obligation to prove responsible sourcing.</p></div>
-      <div class="cp-card"><h3>Producers, Exporters &amp; Refiners</h3><p>Mining companies, exporters and refiners who must supply evidence to their buyers in order to keep selling into European markets.</p></div>
-      <div class="cp-card"><h3>Cooperatives</h3><p>Artisanal and small-scale producer groups formalising their operations to meet recognised responsible sourcing standards.</p></div>
-      <div class="cp-card"><h3>Assurance &amp; Traceability Firms</h3><p>International providers who need a trusted field delivery partner in the markets they cannot reach.</p></div>
-    </div>
-  </div>
-</section>
+
 <section class="cp-banner flip" id="method" style="background-image:url('images/comp-approach.jpg');">
   <div class="cp-split-content cp-glass" style="max-width:48%;">
     <span class="cp-eyebrow">From Site to Supply Chain</span>
@@ -323,14 +361,14 @@
 <section class="cp-sec grey" id="founding">
   <div class="cp-wrap">
     <div class="cp-head">
-      <div><span class="cp-eyebrow">Become a Founding Client</span><h2 class="cp-h2">Start with <span class="a">one site.</span></h2></div>
-      <p class="cp-lead">Our cobalt verification work starts in 2027. We do not have case studies yet and we will not pretend otherwise. We are taking on a small number of founding clients who want a field partner in Lualaba and their compliance evidence in place on ICON Compliance before the Batteries Regulation due diligence date of 18 August 2027. A single-site pilot tells you where you stand before you commit to anything larger.</p>
+      <div><span class="cp-eyebrow">Become a Founding Client</span><h2 class="cp-h2">Start your <span class="a">compliance journey.</span></h2></div>
+      <p class="cp-lead">Our cobalt compliance work begins in 2027, ahead of the Batteries Regulation due diligence date of 18 August 2027. We are onboarding a small number of founding clients now: mining companies that want their compliance managed on ICON Compliance from day one, and buyers that want a field partner in Lualaba in place before the deadline. Founding clients shape the platform and receive priority access to our field team.</p>
     </div>
     <div class="cp-grid4">
-      <div class="cp-card"><h3>Scope</h3><p>One site, three to four weeks.</p></div>
-      <div class="cp-card"><h3>Fee</h3><p>Fixed, from &pound;8,000 per site. Additional sites in the same area quoted at a reduced rate.</p></div>
-      <div class="cp-card"><h3>Included</h3><p>Desk review, two site visits, interviews, evidence check, written report, one follow-up call.</p></div>
-      <div class="cp-card"><h3>Not included</h3><p>The notified-body verification itself. We prepare you for it; we do not replace it.</p></div>
+      <div class="cp-card"><h3>Onboarding</h3><p>Your workspace set up on ICON Compliance, documents and policies loaded, sites registered.</p></div>
+      <div class="cp-card"><h3>First verification</h3><p>Desk review, two site visits, worker interviews and an evidence check on your first site, in three to four weeks.</p></div>
+      <div class="cp-card"><h3>Ongoing</h3><p>Inspections, corrective actions, monitoring and reporting managed in the platform with local support.</p></div>
+      <div class="cp-card"><h3>Certification</h3><p>We prepare you for notified-body verification and scheme audits. We do not replace them; ICONGRP is not an accredited certification body.</p></div>
     </div>
   </div>
 </section>
@@ -338,7 +376,7 @@
   <div class="cp-split-content cp-glass" style="max-width:50%;">
     <span class="cp-eyebrow">Request a Demonstration</span>
     <h2 class="cp-h2">Tell us about <span class="a">your supply chain.</span></h2>
-    <p>We respond within one working day with an honest assessment of what the regulation requires of you, what a pilot would involve, and a walk-through of the ICON Compliance platform.</p>
+    <p>We respond within one working day with an honest assessment of what the regulation requires of you, what onboarding would involve, and a walk-through of the ICON Compliance platform.</p>
     <form class="cp-form" name="compliance-review" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/compliance.html?submitted=true"><input type="hidden" name="form-name" value="compliance-review"><input type="hidden" name="enquiry_type" value="Compliance"><p style="display:none;"><label>Do not fill this in: <input name="bot-field"></label></p>
       <div class="row">
         <div><label>Name</label><input type="text" name="name" placeholder="Your full name" required></div>
@@ -346,7 +384,7 @@
       </div>
       <div class="row">
         <div><label>Role</label><input type="text" name="role" placeholder="Your job title" required></div>
-        <div><label>I am a...</label><select name="type" required><option value="">Select...</option><option>Importer or brand</option><option>Producer or processor</option><option>Cooperative</option><option>Assurance or traceability firm</option><option>Other</option></select></div>
+        <div><label>I am a...</label><select name="type" required><option value="">Select...</option><optgroup label="Mining companies"><option>Mining company or exporter: managed compliance</option><option>Cooperative or small-scale producer</option></optgroup><optgroup label="International buyers"><option>Importer, brand or battery maker: due diligence</option><option>Refiner or processor</option></optgroup><option>Assurance or traceability firm</option><option>Other</option></select></div>
       </div>
       <label>Email</label><input type="email" name="email" placeholder="your@company.com" required>
       <label>Message</label><textarea name="message" placeholder="Tell us about the site or supply line you need to stand behind."></textarea>
@@ -363,10 +401,10 @@
       <div class="cp-card"><h3>Do you trade cobalt?</h3><p>No. Neither ICONGRP nor ICON GRP SARL buys, sells or trades cobalt or any other material we verify.</p></div>
       <div class="cp-card"><h3>How do you reach sites in Lualaba?</h3><p>Our field team is based in Kolwezi. Sites in the Kolwezi, Fungurume and Likasi areas are reached by road within a day.</p></div>
       <div class="cp-card"><h3>What if you find child labour?</h3><p>The client is told the same day, the finding is recorded as critical, the case is referred to the local child protection body, and the site cannot be reported as compliant until a follow-up confirms it has been addressed.</p></div>
-      <div class="cp-card"><h3>Do you have case studies?</h3><p>Not yet. The cobalt work starts in 2027 and we are taking on founding pilot clients now.</p></div>
+      <div class="cp-card"><h3>Do you have case studies?</h3><p>Our cobalt compliance work begins in 2027 and we are onboarding founding clients now. References will be available as those engagements complete.</p></div>
       <div class="cp-card"><h3>Which regulations do you cover?</h3><p>The EU Batteries Regulation (due diligence from 18 August 2027), the EU Deforestation Regulation, OECD Due Diligence Guidance, 3TG conflict minerals rules and, from July 2029, the CSDDD for the largest companies.</p></div>
       <div class="cp-card"><h3>Who sees our data?</h3><p>Your named contacts, our field team and the UK reviewer. Data is held on encrypted UK-administered storage and we sign an NDA before starting.</p></div>
-      <div class="cp-card"><h3>How much does a pilot cost?</h3><p>From &pound;8,000 for one site over three to four weeks, fixed in advance.</p></div>
+      <div class="cp-card"><h3>How is the service priced?</h3><p>Managed compliance is a monthly subscription that includes the platform and local support. Due diligence verifications are priced per site. We confirm pricing in writing after an initial conversation.</p></div>
     </div>
   </div>
 </section>
